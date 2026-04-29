@@ -1,24 +1,15 @@
 {
   "name": "baidumap-to-amap",
-  "version": "1.0.0",
-  "description": "百度地图收藏点转移到高德地图快速方案",
-  "main": "getFromBd.js",
+  "version": "2.0.0",
+  "description": "导出百度地图收藏点，转换为高德坐标，并自动导入高德收藏。",
+  "type": "module",
+  "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "verify": "node verifyCoords.js"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/2van/baidumap-to-amap.git"
-  },
-  "author": "",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/2van/baidumap-to-amap/issues"
-  },
-  "homepage": "https://github.com/2van/baidumap-to-amap#readme",
-  "dependencies": {
-    "puppeteer": "^8.0.0",
-    "request": "^2.88.2"
-  },
-  "type": "module"
+  "dependencies": {},
+  "devDependencies": {
+    "puppeteer": "^24.42.0"
+  }
 }
